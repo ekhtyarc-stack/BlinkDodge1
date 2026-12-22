@@ -1,0 +1,15 @@
+# How far from the attacker the target appears (blocks).
+distance: 4.0
+
+# The distance is randomised by up to this much either way (0 = always exactly "distance").
+variation: 0.5
+
+# Minimum time between blinks (milliseconds). Hits during this time are still blocked.
+cooldown-ms: 300
+
+# Particles when blinking.
+effects: true
+
+# Teleport sound: true = every player on the server hears it, false = only people nearby.
+sound-for-everyone: true
+sound-volume: 1.0

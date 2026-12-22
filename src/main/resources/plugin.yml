@@ -1,0 +1,16 @@
+name: BlinkDodge
+version: '1.1.0'
+main: dev.blinkdodge.BlinkDodgePlugin
+api-version: '26.2'
+description: "Blink a chosen player to a random spot around anyone who hits them, facing them."
+
+commands:
+  target:
+    description: Choose who blinks, and turn BlinkDodge on or off
+    usage: /target [player|on|off|clear]
+    permission: blinkdodge.admin
+
+permissions:
+  blinkdodge.admin:
+    description: Use /target
+    default: op
